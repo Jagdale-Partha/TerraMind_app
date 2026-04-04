@@ -154,7 +154,7 @@ export default function FarmSetup() {
           </View>
 
           <View style={[styles.statCard, Shadow.sm]}>
-            <View style={[styles.statIcon, { backgroundColor: canFinish ? '#DCFCE7' : Colors.borderLight }]}>
+            <View style={[styles.statIcon, { backgroundColor: canFinish ? '#ecfccb' : Colors.borderLight }]}>
               <Ionicons name="checkmark-circle" size={18} color={canFinish ? Colors.success : Colors.textMuted} />
             </View>
             <Text style={[styles.statVal, { color: canFinish ? Colors.success : Colors.textMuted }]}>
@@ -180,7 +180,7 @@ export default function FarmSetup() {
           disabled={!canFinish || saving}
         >
           <LinearGradient
-            colors={canFinish ? ['#15803D', '#22C55E'] : [Colors.border, Colors.border]}
+            colors={canFinish ? ['#65a30d', '#84cc16'] : [Colors.border, Colors.border]}
             start={{ x: 0, y: 0 }}
             end={{ x: 1, y: 1 }}
             style={styles.completeBtnGrad}

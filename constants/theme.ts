@@ -1,10 +1,10 @@
 export const Colors = {
-  background: '#FDFCF8',
-  primary: '#15803D',
-  primaryLight: '#DCFCE7',
-  primaryMedium: '#22C55E',
-  primaryDark: '#166534',
-  textDark: '#1A2E1A',
+  background: '#f7fee7',
+  primary: '#65a30d',
+  primaryLight: '#ecfccb',
+  primaryMedium: '#84cc16',
+  primaryDark: '#3f6212',
+  textDark: '#1a2e05',
   textMuted: '#6B7280',
   textLight: '#9CA3AF',
   cardBg: '#FFFFFF',
@@ -16,7 +16,7 @@ export const Colors = {
   success: '#10B981',
   white: '#FFFFFF',
   black: '#000000',
-  overlay: 'rgba(21, 128, 61, 0.08)',
+  overlay: 'rgba(101, 163, 13, 0.08)',
 };
 
 export const Radius = {
@@ -49,21 +49,21 @@ export const FontSize = {
 
 export const Shadow = {
   sm: {
-    shadowColor: '#15803D',
+    shadowColor: '#65a30d',
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.06,
     shadowRadius: 8,
     elevation: 2,
   },
   md: {
-    shadowColor: '#15803D',
+    shadowColor: '#65a30d',
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.1,
     shadowRadius: 16,
     elevation: 4,
   },
   lg: {
-    shadowColor: '#15803D',
+    shadowColor: '#65a30d',
     shadowOffset: { width: 0, height: 8 },
     shadowOpacity: 0.14,
     shadowRadius: 24,

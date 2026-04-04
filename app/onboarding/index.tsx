@@ -43,7 +43,7 @@ export default function OnboardingWelcome() {
       >
         {/* Hero gradient */}
         <LinearGradient
-          colors={['#166534', '#15803D', '#22C55E']}
+          colors={['#3f6212', '#65a30d', '#84cc16']}
           start={{ x: 0.1, y: 0 }}
           end={{ x: 0.9, y: 1 }}
           style={styles.hero}
@@ -72,9 +72,9 @@ export default function OnboardingWelcome() {
             </View>
             <View style={styles.previewStats}>
               {[
-                { k: 'N', v: '148', u: 'kg/ha', color: '#22C55E' },
+                { k: 'N', v: '148', u: 'kg/ha', color: '#84cc16' },
                 { k: 'pH', v: '6.2', u: '', color: '#84CC16' },
-                { k: 'NDVI', v: '72', u: '%', color: '#22C55E' },
+                { k: 'NDVI', v: '72', u: '%', color: '#84cc16' },
               ].map(s => (
                 <View key={s.k} style={styles.previewStat}>
                   <Text style={[styles.previewStatVal, { color: s.color }]}>
@@ -162,7 +162,7 @@ const styles = StyleSheet.create({
   },
   patternStripe: {
     flex: 1,
-    backgroundColor: '#166534',
+    backgroundColor: '#3f6212',
     marginHorizontal: 3,
     borderRadius: 999,
     transform: [{ rotate: '15deg' }, { scaleY: 2 }],
@@ -197,7 +197,7 @@ const styles = StyleSheet.create({
     borderColor: 'rgba(255,255,255,0.2)',
   },
   previewRow: { flexDirection: 'row', alignItems: 'center', gap: 6, marginBottom: 10 },
-  previewDot: { width: 8, height: 8, borderRadius: 4, backgroundColor: '#22C55E' },
+  previewDot: { width: 8, height: 8, borderRadius: 4, backgroundColor: '#84cc16' },
   previewLabel: {
     fontFamily: 'Inter_500Medium',
     fontSize: FontSize.xs,

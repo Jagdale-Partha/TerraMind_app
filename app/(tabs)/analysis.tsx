@@ -45,7 +45,7 @@ html,body{width:100%;height:100%;overflow:hidden;background:#1a2e1a;}
 <body>
 <div id="map"></div>
 <div class="legend">
-  <div class="leg-item"><div class="leg-dot" style="background:#22C55E"></div>Good Health</div>
+  <div class="leg-item"><div class="leg-dot" style="background:#84cc16"></div>Good Health</div>
   <div class="leg-item"><div class="leg-dot" style="background:#FDE047"></div>Moderate</div>
   <div class="leg-item"><div class="leg-dot" style="background:#F97316"></div>Stressed</div>
   <div class="leg-item"><div class="leg-dot" style="background:#EF4444"></div>Severe Risk</div>
@@ -65,7 +65,7 @@ var sw=bounds.getSouthWest(), ne=bounds.getNorthEast();
 var midLat=(sw.lat+ne.lat)/2, midLng=(sw.lng+ne.lng)/2;
 
 var zones=[
-  {pts:[[sw.lat,sw.lng],[midLat,sw.lng],[midLat,midLng],[sw.lat,midLng]],color:'#22C55E',opacity:0.45},
+  {pts:[[sw.lat,sw.lng],[midLat,sw.lng],[midLat,midLng],[sw.lat,midLng]],color:'#84cc16',opacity:0.45},
   {pts:[[midLat,sw.lng],[ne.lat,sw.lng],[ne.lat,midLng],[midLat,midLng]],color:'#FDE047',opacity:0.5},
   {pts:[[sw.lat,midLng],[midLat,midLng],[midLat,ne.lng],[sw.lat,ne.lng]],color:'#F97316',opacity:0.5},
   {pts:[[midLat,midLng],[ne.lat,midLng],[ne.lat,ne.lng],[midLat,ne.lng]],color:'#EF4444',opacity:0.45},
@@ -89,7 +89,7 @@ const ZONES_DATA = [
     id: 'zone-a',
     title: 'Zone A (SE · 0.8 ha)',
     status: 'Good Health',
-    color: '#22C55E',
+    color: '#84cc16',
     issues: [
       { icon: '💧', label: 'Irrigation', detail: 'Water table at 1.2 m depth. Soil moisture 68%. No intervention needed.' },
       { icon: '🌱', label: 'Soil Fertility', detail: 'Phosphorus and Potassium are adequate. No major deficiencies.' },
@@ -319,7 +319,7 @@ export default function AnalysisDashboard() {
             {/* Zone legend pills */}
             <View style={styles.zoneLegend}>
               {[
-                { label: 'Good Health', color: '#22C55E' },
+                { label: 'Good Health', color: '#84cc16' },
                 { label: 'Moderate', color: '#FDE047' },
                 { label: 'Stressed', color: '#F97316' },
                 { label: 'Severe Risk', color: '#EF4444' },

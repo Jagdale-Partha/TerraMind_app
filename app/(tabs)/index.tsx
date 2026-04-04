@@ -177,7 +177,7 @@ function SoilSensingCard() {
   const spin = spinAnim.interpolate({ inputRange: [0, 1], outputRange: ['0deg', '360deg'] });
 
   const READINGS = [
-    { label: 'Nitrogen (N)', value: '124 mg/kg', pct: 62, color: '#22C55E' },
+    { label: 'Nitrogen (N)', value: '124 mg/kg', pct: 62, color: '#84cc16' },
     { label: 'Phosphorus (P)', value: '41 mg/kg', pct: 82, color: '#3B82F6' },
     { label: 'Potassium (K)', value: '198 mg/kg', pct: 88, color: '#A855F7' },
     { label: 'Soil pH', value: '6.8', pct: 90, color: '#F59E0B' },
@@ -187,7 +187,7 @@ function SoilSensingCard() {
 
   return (
     <View style={[tabStyles.calibCard, Shadow.md]}>
-      <LinearGradient colors={['#0F2818', '#15803D']} style={tabStyles.calibGrad}>
+      <LinearGradient colors={['#1a2e05', '#65a30d']} style={tabStyles.calibGrad}>
         {phase === 'sensing' ? (
           <>
             {/* spinning sensor animation */}
@@ -225,7 +225,7 @@ function SoilSensingCard() {
             {/* live wave */}
             <View style={[tabStyles.waveRow, { marginTop: Spacing.md }]}>
               {Array.from({ length: 12 }).map((_, i) => (
-                <WaveDot key={i} index={i} color="#22C55E" />
+                <WaveDot key={i} index={i} color="#84cc16" />
               ))}
             </View>
           </>
@@ -254,7 +254,7 @@ function SoilSensingCard() {
 
             <TouchableOpacity style={tabStyles.ssAnalyzeBtn} activeOpacity={0.85}>
               <LinearGradient
-                colors={['#22C55E', '#15803D']}
+                colors={['#84cc16', '#65a30d']}
                 start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }}
                 style={tabStyles.ssAnalyzeGrad}
               >
@@ -312,7 +312,7 @@ function DeviceScanTab() {
       {phase === 'idle' && (
         <TouchableOpacity style={tabStyles.scanBtn} onPress={handleScan} activeOpacity={0.85}>
           <LinearGradient
-            colors={['#15803D', '#22C55E']}
+            colors={['#65a30d', '#84cc16']}
             start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }}
             style={tabStyles.scanGrad}
           >
@@ -513,7 +513,7 @@ export default function ScanHub() {
             disabled={isAnalysing}
           >
             <LinearGradient
-              colors={isAnalysing ? ['#166534', '#15803D'] : ['#15803D', '#22C55E']}
+              colors={isAnalysing ? ['#3f6212', '#65a30d'] : ['#65a30d', '#84cc16']}
               start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }}
               style={styles.analyseBtnGrad}
             >
@@ -1120,7 +1120,7 @@ const tabStyles = StyleSheet.create({
     height: 90,
     borderRadius: 45,
     borderWidth: 3,
-    borderColor: '#22C55E',
+    borderColor: '#84cc16',
     borderTopColor: 'transparent',
   },
   sensorCore: {
@@ -1155,7 +1155,7 @@ const tabStyles = StyleSheet.create({
   },
   ssProgressFill: {
     height: 8,
-    backgroundColor: '#22C55E',
+    backgroundColor: '#84cc16',
     borderRadius: 4,
   },
   ssProgressPct: {
